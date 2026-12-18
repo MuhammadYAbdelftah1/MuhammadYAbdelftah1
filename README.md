@@ -2,15 +2,16 @@
 
 > **I stop revenue leaking in silence.**
 
-Associate Product Manager with 10 years across banking, telecom, sales operations and product. I connect product decisions to revenue and retention: backlog prioritisation, user stories and acceptance criteria, funnel and leakage analysis, CRM and customer-success operations.
+Associate Product Manager with 10 years across banking, telecom, sales operations and product. I connect product decisions to revenue and retention.
 
-Live: https://mo-yf.me/projects.html — Alexandria, Egypt (UTC+2) · Remote, EMEA overlap · Arabic native, English professional.
+Alexandria, Egypt (UTC+2) · Remote, EMEA overlap · Arabic native, English professional.
 
 
 ## Live work
 
-- **CRM Revenue Leakage Audit** — find open deals with no next step, stale pipeline and aging risk in 15 minutes. English and Arabic. https://github.com/MuhammadYAbdelftah1/crm-revenue-leakage-audit
-- **Projects page** — live calculator: what silent pipeline is costing you. https://mo-yf.me/projects.html
+- **CRM Revenue Leakage Audit** — live tool + calculator: https://mo-yf.me/projects.html
+  Code and templates: https://github.com/MuhammadYAbdelftah1/crm-revenue-leakage-audit
+- **Product Decision Kit** — decision templates in English and Arabic: https://github.com/mtbrmg/product-decision-kit
 
 
 ## What I work on
@@ -18,7 +19,6 @@ Live: https://mo-yf.me/projects.html — Alexandria, Egypt (UTC+2) · Remote, EM
 - Product management and product operations
 - Revenue operations and sales operations
 - Customer success and support-to-product loops
-- Decision templates in English and Arabic: https://github.com/mtbrmg/product-decision-kit
 
 
 ## Tools
@@ -28,6 +28,7 @@ Salesforce, HubSpot, Zoho CRM, Microsoft Dynamics 365, Linear, Notion, Miro, Exc
 
 ## Contact
 
+- Website: https://mo-yf.me
 - LinkedIn: https://www.linkedin.com/in/abdel-fatah/
 - Himalayas: https://himalayas.app/@muhammadabdel-ftah
 - Email: muhammad.y.abdelftah@gmail.com
