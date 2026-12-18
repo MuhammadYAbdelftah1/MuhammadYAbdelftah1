@@ -1,18 +1,17 @@
 # Muhammad Youssef Abd El-Fatah
 
-> **I stop revenue leaking in silence.**
+**From the complaint line to the product roadmap.**
 
-Associate Product Manager with 10 years across banking, telecom, sales operations and product. I connect product decisions to revenue and retention.
+Associate Product Manager. Product management first, then sales and customer service.
+I connect product decisions to revenue and retention.
 
-Alexandria, Egypt (UTC+2) · Remote, EMEA overlap · Arabic native, English professional.
+10 years across banking, telecom, sales operations and product. Arabic native, English professional. Alexandria, Egypt (UTC+2), remote EMEA overlap.
 
-
-## Live work
+## Live projects
 
 - **CRM Revenue Leakage Audit** — live tool + calculator: https://mo-yf.me/projects.html
   Code and templates: https://github.com/MuhammadYAbdelftah1/crm-revenue-leakage-audit
-- **Product Decision Kit** — decision templates in English and Arabic: https://github.com/mtbrmg/product-decision-kit
-
+- All projects: https://mo-yf.me/projects.html
 
 ## What I work on
 
@@ -20,15 +19,19 @@ Alexandria, Egypt (UTC+2) · Remote, EMEA overlap · Arabic native, English prof
 - Revenue operations and sales operations
 - Customer success and support-to-product loops
 
+## Contribution
+
+- Product Decision Kit (Mtbrmg organization, contributor): https://github.com/mtbrmg/product-decision-kit
 
 ## Tools
 
-Salesforce, HubSpot, Zoho CRM, Microsoft Dynamics 365, Linear, Notion, Miro, Excel, Google Sheets, Odoo
-
+Salesforce, HubSpot, Zoho CRM, Microsoft Dynamics 365, Odoo, Linear, Notion, Miro, Excel, Google Sheets
 
 ## Contact
 
-- Website: https://mo-yf.me
+- Clients: ask@mo-yf.me
+- Hiring: muhammad.y.abdelftah@gmail.com
 - LinkedIn: https://www.linkedin.com/in/abdel-fatah/
 - Himalayas: https://himalayas.app/@muhammadabdel-ftah
-- Email: muhammad.y.abdelftah@gmail.com
+
+Mo-yf.me — HECTORIAL PRODUCT MANAGER
